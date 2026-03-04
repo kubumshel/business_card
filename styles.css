@@ -1,0 +1,42 @@
+
+
+
+body {
+    margin: 20px; /* Add some margin around the content */
+   
+    /* Add a font family to the entire business card for a more polished look */
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /* Set a clean and modern font for the business card */
+
+}
+
+
+/* sliming the image down to fit the card */
+.avatar {
+    width: 150px; /* Set the width of the avatar image */
+}
+
+.card{
+    /*border-color: blue;
+    border-width: 1px;
+    border-style: dotted;*/
+
+    padding: 20px;/* Add padding inside the card */
+    display: flex; /* Use flexbox to align items horizontally */
+    justify-content: space-around;/* Add space around the child elements */
+    width: 400px; /* Set a fixed width for the card */
+    
+    margin: 0 auto; /* Add margin around the card and center it horizontally */
+
+    text-align: center; /* Center-align the text within the card */
+    
+    /* Add colors to the card  https://coolors.co/  */
+    color: #2b2839; /* Set the text color to a dark shade of purple */
+    background-color: #d8cefe; /* Set the background color to a light shade of purple */
+    border-bottom: 10px solid #ddebf8; /* Add a bottom border with a light shade of blue */;
+}
+
+
+.italic { /* Utility class to apply italic styling to text */
+    font-style: italic;
+}
+
